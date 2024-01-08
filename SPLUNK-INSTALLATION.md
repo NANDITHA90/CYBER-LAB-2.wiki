@@ -93,7 +93,11 @@
 
 ### (6) Splunk Enterprise (Logs Forwarded by the Universal Forwarder in the Splunk Indexer Web Application)
 
+- Filter : **Kali**
+
 ![vn](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/d7f83ad6-5037-42d9-bf69-010ed20f64dd)
+
+- Filter : **index="main"**
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/e600d02d-9e1c-418e-aaaa-421d59426e7e)
 
