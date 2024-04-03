@@ -58,38 +58,52 @@
 
 
 ### (1) Installing Universal Forwarder...
-- Using Command : **sudo dpkg -i splunkforwarder-9.1.2-b6b9c8185839-linux-2.6-amd64.deb**
+- Using Command : **sudo dpkg -i splunkforwarder-9.2.1-78803f08aabb-linux-2.6-amd64.deb**
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/4c12a332-205c-4126-aa07-91c1a875cc7c)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/fe393c90-95b4-4097-849e-39090c3df4d5)
 
 
 ### (2) Accept License...
 - Using Command : **sudo ./splunk start --accept-license**
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/5f077f67-825b-4b77-906e-c8f81beabf13)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/d3fc3ded-0c5e-46f4-b61f-d7f54df03af4)
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/cbddbf5c-c8a4-4a33-830a-6fb024dc0dae)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/c90daabb-6763-4f44-b423-ac77795e880a)
 
-### (3) Configure with 2 parameters...
+### (3) Check Status
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/a3f9ee42-52e4-467a-8d59-818a3d54d56f)
+
+> RUNNING
+
+### (4) Configure with 2 parameters...
 - Using Command : 
-  - **sudo ./splunk add forward-server 192.168.0.1:9997**
-  - **sudo ./splunk add forward-server 146.190.44.172:9997**
+  - **sudo ./splunk add forward-server 192.168.29.184:9997**
+  - **sudo ./splunk add forward-server 146.190.29.184:8090**
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/d08d5379-2926-440b-8a6e-13cdaf455b65)
-- Using Command : **sudo ./splunk set deploy-poll 192.168.1.101:8089**
+> `192.168.29.184` ---> Laptops IP Address (Windows 11) (Where the Enterpriser is Installed)
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/ca5f844d-f17e-40c5-974e-26438227cae3)
- 
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/0bdae910-a42e-4493-a5cc-48da14f74839)
+
+- Using Command : **sudo ./splunk set deploy-poll 192.168.29.184:8089**
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/ad3b9d0c-0fa7-4550-bbd4-9ec2d3c05921)
 
 ### (4)Command What to Monitor...
+
 - Using Command : **sudo ./splunk add monitor /var/log**
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/6783bef3-20d5-4e9a-962a-110ef5d85a10)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/a881a2d9-398b-474e-8992-561cc1c613d0)
 
 ### (5) Restart the Splunk...
+
 - Using Command : **sudo ./splunk restart**
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/e524015c-f385-4088-811b-eaf0b8bfd6ec)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/f25d6068-6901-4fe7-af59-49423bd5fe80)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/61f859d6-be4a-4b39-80e4-2f86f272ac48)
+
+> Also Try Some Update
 
 ### (6) Splunk Enterprise (Logs Forwarded by the Universal Forwarder in the Splunk Indexer Web Application)
 
