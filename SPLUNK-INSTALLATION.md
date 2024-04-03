@@ -58,6 +58,9 @@
 
 
 ### (1) Installing Universal Forwarder...
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/aef4b877-8de6-44cc-9d55-85fe6d89deea)
+
 - Using Command : **sudo dpkg -i splunkforwarder-9.2.1-78803f08aabb-linux-2.6-amd64.deb**
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-2/assets/85455463/fe393c90-95b4-4097-849e-39090c3df4d5)
